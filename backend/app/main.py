@@ -34,6 +34,7 @@ settings = get_settings()
 app = FastAPI(
     title=settings.app_name,
     version="1.0.0",
+    redoc_url=None,
     description="Company Staff Accommodation Management System API",
     lifespan=lifespan,
 )
