@@ -2,6 +2,13 @@
 
 Habitoria helps a company manage staff accommodation from property setup through resident stays, maintenance, and monthly charges. It includes separate staff and resident experiences, a REST API, and optional AI helpers that still work without a paid API key.
 
+## Live demo
+
+- App: <https://habitoria-web-lavanya096-arul.onrender.com>
+- API documentation: <https://habitoria-api-lavanya096-arul.onrender.com/docs>
+- API health: <https://habitoria-api-lavanya096-arul.onrender.com/api/health>
+
+The free web service can spin down while idle, so its first request may take about 50 seconds to respond. The free PostgreSQL database expires after 30 days; see [Render's free instance limits](https://render.com/docs/free).
 ## Deploy on Render
 
 The `render.yaml` Blueprint defines the frontend, API, and PostgreSQL database. In Render, choose **New → Blueprint**, connect this GitHub repository, and deploy the Blueprint. Render will ask you to set the three demo passwords; choose them and keep them private. The app seeds sample data when the new database starts.
