@@ -5,7 +5,7 @@ import { renderAllocationsPage } from "./pages/allocations.js";
 import { renderBillingPage } from "./pages/billing.js";
 import { renderDashboardPage } from "./pages/dashboard.js";
 import { renderForecastPage } from "./pages/forecast.js";
-import { renderLoginPage } from "./pages/login.js?v=2";
+import { renderLoginPage } from "./pages/login.js?v=3";
 import { renderMaintenancePage } from "./pages/maintenance.js";
 import { renderPropertiesPage } from "./pages/properties.js";
 import { renderResidentPortalPage } from "./pages/resident_portal.js";
