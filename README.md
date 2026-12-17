@@ -9,6 +9,7 @@ Habitoria helps a company manage staff accommodation from property setup through
 - API health: <https://habitoria-api-lavanya096-arul.onrender.com/api/health>
 
 The free web service can spin down while idle, so its first request may take about 50 seconds to respond. The free PostgreSQL database expires after 30 days; see [Render's free instance limits](https://render.com/docs/free).
+
 ## Deploy on Render
 
 The `render.yaml` Blueprint defines the frontend, API, and PostgreSQL database. In Render, choose **New → Blueprint**, connect this GitHub repository, and deploy the Blueprint. Render will ask you to set the three demo passwords; choose them and keep them private. The app seeds sample data when the new database starts.
@@ -72,6 +73,8 @@ Use these seeded email addresses with the passwords you entered in `.env`:
 
 The login page can fill the demo email addresses; enter the matching password from your private `.env` file.
 
+For the live Render app, there are no public default passwords. The deployment uses private environment variables; share the live demo passwords with reviewers separately, not in this repository.
+
 To stop the app, press `Ctrl+C` in the Compose terminal. `docker compose down` also stops and removes the containers while preserving the database volume. The sample database is seeded only when the database is empty; existing data and passwords are not overwritten. To recreate a clean sample database, `docker compose down -v` removes the stored database volume and all its data.
 
 ## What the project includes
@@ -84,7 +87,8 @@ To stop the app, press `Ctrl+C` in the Compose terminal. `docker compose down` a
 - **Billing:** Monthly rent or payroll deduction charges, daily proration for partial months and transfers, and resident statements.
 - **Dashboard:** Occupancy by building, vacant and maintenance beds, upcoming check-outs, open tickets, and document expiry alerts.
 - **Resident portal:** Mobile-friendly room details, handovers, maintenance requests, and statements.
-- **Bonus features:** Per-room maintenance QR codes, Excel resident import/template, document expiry alerts, and three-month occupancy forecast.
+- **Room QR codes:** From **Properties**, open a room's QR code and download its PNG. Scanning it opens the mobile maintenance form for that room. On Render, the QR link points to the live app; the first request may take longer if the free service has been idle.
+- **Other bonus features:** Excel resident import/template, document expiry alerts, and three-month occupancy forecast.
 
 ## AI features
 
