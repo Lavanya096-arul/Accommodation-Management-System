@@ -100,6 +100,12 @@ The system runs without a Gemini key:
 
 Setting `GEMINI_API_KEY` enables optional Gemini text extraction and summaries. The core app and offline search/recommendation paths do not require a paid key.
 
+## Languages and technologies
+
+- **Languages:** Python, JavaScript (ES modules), HTML, CSS, and SQL.
+- **Backend:** FastAPI, Pydantic, SQLAlchemy, and PostgreSQL.
+- **Frontend:** Responsive single-page app served by Nginx.
+- **Run and CI:** Docker Compose, Render Blueprint, GitHub Actions, and pytest.
 ## Architecture and data
 
 - `frontend/` is a responsive JavaScript single-page app served by Nginx. Nginx proxies `/api/` requests to FastAPI.
