@@ -255,7 +255,11 @@ export function renderLoginPage(root, redirectHash = null) {
         setSession(data.access_token, data.user);
         showToast(`Welcome, ${data.user.full_name}`, "success");
         if (redirectHash && !redirectHash.startsWith("#/login")) {
-          window.location.hash = redirectHash;
+          if (window.location.hash === redirectHash) {
+            window.dispatchEvent(new Event("hashchange"));
+          } else {
+            window.location.hash = redirectHash;
+          }
         } else {
           window.location.hash = data.user.role === "resident" ? "#/resident" : "#/dashboard";
         }
