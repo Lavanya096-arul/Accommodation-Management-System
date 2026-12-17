@@ -35,7 +35,6 @@ services:
   - type: web
     name: habitoria-web-lavanya096-arul
     runtime: static
-    plan: free
     rootDir: frontend
     buildCommand: printf 'window.HABITORIA_API_BASE_URL = "%s";\n' "$API_BASE_URL" > config.js
     staticPublishPath: .
