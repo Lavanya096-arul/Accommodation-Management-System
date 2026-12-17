@@ -145,7 +145,7 @@ def _send_reset_email(to_email: str, full_name: str, reset_token: str) -> bool:
 
     msg = EmailMessage()
     msg["Subject"] = f"{settings.app_name} - Password Reset Code"
-    msg["From"] = settings.smtp_from_email.strip() or settings.smtp_user.strip() or "noreply@stayops.local"
+    msg["From"] = settings.smtp_from_email.strip() or settings.smtp_user.strip() or "noreply@habitoria.local"
     msg["To"] = to_email
     msg.set_content(
         f"Hello {full_name},\n\n"

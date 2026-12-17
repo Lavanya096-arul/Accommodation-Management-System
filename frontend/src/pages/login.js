@@ -18,9 +18,9 @@ export function renderLoginPage(root, redirectHash = null) {
       <div class="min-h-screen bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 flex items-center justify-center p-4">
         <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl p-6 sm:p-8">
           <div class="flex items-center gap-3 mb-6">
-            <div class="w-11 h-11 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-bold text-lg">SO</div>
+            <div class="w-11 h-11 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-bold text-lg">HA</div>
             <div>
-              <h1 class="text-xl font-bold text-slate-900">StayOps AMS</h1>
+              <h1 class="text-xl font-bold text-slate-900">Habitoria AMS</h1>
               <p class="text-xs text-slate-500">Company Staff Accommodation System</p>
             </div>
           </div>

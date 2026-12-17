@@ -5,7 +5,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     """Application settings loaded from environment variables or .env."""
 
-    app_name: str = "Accommodation Management System"
+    app_name: str = "Habitoria - Staff Accommodation Management"
     app_env: str = "development"
     log_level: str = "INFO"
 

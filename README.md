@@ -1,6 +1,14 @@
-# StayOps — Staff Accommodation Management System
+# Habitoria — Staff Accommodation Management System
 
-StayOps helps a company manage staff accommodation from property setup through resident stays, maintenance, and monthly charges. It includes separate staff and resident experiences, a REST API, and optional AI helpers that still work without a paid API key.
+Habitoria helps a company manage staff accommodation from property setup through resident stays, maintenance, and monthly charges. It includes separate staff and resident experiences, a REST API, and optional AI helpers that still work without a paid API key.
+
+## Deploy on Render
+
+The `render.yaml` Blueprint defines the frontend, API, and PostgreSQL database. In Render, choose **New → Blueprint**, connect this GitHub repository, and deploy the Blueprint. Render will ask you to set the three demo passwords; choose them and keep them private. The app seeds sample data when the new database starts.
+
+This free demo setup has platform limits: Render may spin down the web services when idle, and the free PostgreSQL database expires after 30 days. See [Render free instance limits](https://render.com/docs/free).
+
+The frontend loads Tailwind CSS and Chart.js from public CDNs, so the browser needs internet access while using the app.
 
 ## Run the app with Docker Compose
 

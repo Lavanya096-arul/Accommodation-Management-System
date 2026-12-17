@@ -60,9 +60,9 @@ export function renderShell(user, currentRoute, contentHtml) {
       <aside class="no-print hidden md:flex md:w-64 md:flex-col bg-white border-r border-slate-200 shrink-0">
         <div class="p-5 border-b border-slate-200">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">SO</div>
+            <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">HA</div>
             <div>
-              <p class="text-sm font-bold text-slate-900 leading-tight">StayOps AMS</p>
+              <p class="text-sm font-bold text-slate-900 leading-tight">Habitoria AMS</p>
               <p class="text-xs text-slate-500">Staff Accommodation</p>
             </div>
           </div>
@@ -82,9 +82,9 @@ export function renderShell(user, currentRoute, contentHtml) {
         <!-- Mobile Top Bar -->
         <header class="no-print md:hidden bg-white border-b border-slate-200 px-4 py-3 flex items-center justify-between sticky top-0 z-30">
           <div class="flex items-center gap-2">
-            <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-xs">SO</div>
+            <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-xs">HA</div>
             <div>
-              <p class="text-sm font-bold text-slate-900">StayOps</p>
+              <p class="text-sm font-bold text-slate-900">Habitoria</p>
               <p class="text-[11px] text-slate-500 capitalize">${escapeHtml(user.full_name)} · ${escapeHtml(user.role)}</p>
             </div>
           </div>

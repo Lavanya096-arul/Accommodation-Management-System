@@ -6,6 +6,8 @@ from app.config import get_settings
 
 def create_db_engine(database_url: str | None = None):
     url = database_url or get_settings().database_url
+    if url.startswith(("postgres://", "postgresql://")):
+        url = "postgresql+psycopg2://" + url.split("://", 1)[1]
     connect_args = {"check_same_thread": False} if url.startswith("sqlite") else {}
     engine = create_engine(url, connect_args=connect_args, pool_pre_ping=True)
 

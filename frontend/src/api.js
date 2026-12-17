@@ -5,6 +5,11 @@ let resolvedApiBase = null;
 
 export async function getApiBase() {
   if (resolvedApiBase) return resolvedApiBase;
+  const configuredBase = window.HABITORIA_API_BASE_URL?.trim();
+  if (configuredBase) {
+    resolvedApiBase = configuredBase.replace(/\/+$/, "");
+    return resolvedApiBase;
+  }
   try {
     const res = await fetch("/api/health", { method: "GET" });
     if (res.ok) {

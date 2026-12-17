@@ -35,7 +35,7 @@ app = FastAPI(
     title=settings.app_name,
     version="1.0.0",
     redoc_url=None,
-    description="Company Staff Accommodation Management System API",
+    description="Habitoria staff accommodation management API",
     lifespan=lifespan,
 )
 

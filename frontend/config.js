@@ -1,0 +1,1 @@
+window.HABITORIA_API_BASE_URL = "";
